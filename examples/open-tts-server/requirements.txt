@@ -1,0 +1,5 @@
+fastapi>=0.110
+uvicorn>=0.29
+numpy>=1.24
+# The default backend. Not needed with --backend tone.
+supertonic>=1.3
