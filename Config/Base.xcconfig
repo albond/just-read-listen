@@ -1,0 +1,16 @@
+// Shared build settings. Machine-specific values (team, bundle prefix) live in Local.xcconfig, which is not in git.
+BUNDLE_ID_PREFIX = com.example
+// The phone and Mac app's identifier. The watch app, its extension and the App Group are named after it.
+APP_BUNDLE_ID = $(BUNDLE_ID_PREFIX).JustReadListen
+// Books opened from Files are copied into the library. On iOS and visionOS the system hands over a copy; the Mac
+// hands over the file itself, which is read once and copied, and the system requires YES there.
+INFOPLIST_KEY_LSSupportsOpeningDocumentsInPlace[sdk=iphoneos*] = NO
+INFOPLIST_KEY_LSSupportsOpeningDocumentsInPlace[sdk=iphonesimulator*] = NO
+INFOPLIST_KEY_LSSupportsOpeningDocumentsInPlace[sdk=xros*] = NO
+INFOPLIST_KEY_LSSupportsOpeningDocumentsInPlace[sdk=xrsimulator*] = NO
+INFOPLIST_KEY_LSSupportsOpeningDocumentsInPlace[sdk=macosx*] = YES
+// The Mac app signs to run on this Mac only and without iCloud, so it builds without a developer team. With a team,
+// Local.xcconfig signs it for real and gives it iCloud, which sync and TestFlight need (see Local.example.xcconfig).
+MAC_SIGN_IDENTITY = -
+MAC_ENTITLEMENTS = Config/JustReadListen-macOS.entitlements
+#include? "Local.xcconfig"

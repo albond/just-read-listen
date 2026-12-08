@@ -1,0 +1,287 @@
+{
+  "fill-specializations": [
+    {
+      "value": {
+        "solid": "srgb:0.97255,0.96863,0.98431,1.00000"
+      }
+    },
+    {
+      "appearance": "dark",
+      "value": {
+        "solid": "srgb:0.12941,0.11765,0.18824,1.00000"
+      }
+    },
+    {
+      "appearance": "tinted",
+      "value": {
+        "solid": "srgb:0.14118,0.14118,0.16078,1.00000"
+      }
+    }
+  ],
+  "groups": [
+    {
+      "name": "Turning pages",
+      "layers": [
+        {
+          "name": "Mint",
+          "glass": false,
+          "image-name-specializations": [
+            {
+              "value": "Mint-Light.png"
+            },
+            {
+              "appearance": "dark",
+              "value": "Mint-Dark.png"
+            },
+            {
+              "appearance": "tinted",
+              "value": "Mint-Mono.png"
+            }
+          ]
+        },
+        {
+          "name": "Lime",
+          "glass": false,
+          "image-name-specializations": [
+            {
+              "value": "Lime-Light.png"
+            },
+            {
+              "appearance": "dark",
+              "value": "Lime-Dark.png"
+            },
+            {
+              "appearance": "tinted",
+              "value": "Lime-Mono.png"
+            }
+          ]
+        },
+        {
+          "name": "Cyan",
+          "glass": false,
+          "image-name-specializations": [
+            {
+              "value": "Cyan-Light.png"
+            },
+            {
+              "appearance": "dark",
+              "value": "Cyan-Dark.png"
+            },
+            {
+              "appearance": "tinted",
+              "value": "Cyan-Mono.png"
+            }
+          ]
+        },
+        {
+          "name": "Gold",
+          "glass": false,
+          "image-name-specializations": [
+            {
+              "value": "Gold-Light.png"
+            },
+            {
+              "appearance": "dark",
+              "value": "Gold-Dark.png"
+            },
+            {
+              "appearance": "tinted",
+              "value": "Gold-Mono.png"
+            }
+          ]
+        },
+        {
+          "name": "Blue",
+          "glass": false,
+          "image-name-specializations": [
+            {
+              "value": "Blue-Light.png"
+            },
+            {
+              "appearance": "dark",
+              "value": "Blue-Dark.png"
+            },
+            {
+              "appearance": "tinted",
+              "value": "Blue-Mono.png"
+            }
+          ]
+        },
+        {
+          "name": "Amber",
+          "glass": false,
+          "image-name-specializations": [
+            {
+              "value": "Amber-Light.png"
+            },
+            {
+              "appearance": "dark",
+              "value": "Amber-Dark.png"
+            },
+            {
+              "appearance": "tinted",
+              "value": "Amber-Mono.png"
+            }
+          ]
+        },
+        {
+          "name": "Violet",
+          "glass": false,
+          "image-name-specializations": [
+            {
+              "value": "Violet-Light.png"
+            },
+            {
+              "appearance": "dark",
+              "value": "Violet-Dark.png"
+            },
+            {
+              "appearance": "tinted",
+              "value": "Violet-Mono.png"
+            }
+          ]
+        },
+        {
+          "name": "Rose",
+          "glass": false,
+          "image-name-specializations": [
+            {
+              "value": "Rose-Light.png"
+            },
+            {
+              "appearance": "dark",
+              "value": "Rose-Dark.png"
+            },
+            {
+              "appearance": "tinted",
+              "value": "Rose-Mono.png"
+            }
+          ]
+        }
+      ],
+      "specular": false,
+      "shadow": {
+        "kind": "neutral",
+        "opacity": 0
+      },
+      "translucency": {
+        "enabled": false,
+        "value": 0
+      }
+    },
+    {
+      "name": "Page block",
+      "layers": [
+        {
+          "name": "Right leaves",
+          "glass": false,
+          "image-name-specializations": [
+            {
+              "value": "Right leaves-Light.png"
+            },
+            {
+              "appearance": "dark",
+              "value": "Right leaves-Dark.png"
+            },
+            {
+              "appearance": "tinted",
+              "value": "Right leaves-Mono.png"
+            }
+          ]
+        },
+        {
+          "name": "Left leaves",
+          "glass": false,
+          "image-name-specializations": [
+            {
+              "value": "Left leaves-Light.png"
+            },
+            {
+              "appearance": "dark",
+              "value": "Left leaves-Dark.png"
+            },
+            {
+              "appearance": "tinted",
+              "value": "Left leaves-Mono.png"
+            }
+          ]
+        }
+      ],
+      "specular": false,
+      "shadow": {
+        "kind": "neutral",
+        "opacity": 0
+      },
+      "translucency": {
+        "enabled": false,
+        "value": 0
+      }
+    },
+    {
+      "name": "Binding",
+      "layers": [
+        {
+          "name": "Hardcover",
+          "glass": false,
+          "image-name-specializations": [
+            {
+              "value": "Hardcover-Light.png"
+            },
+            {
+              "appearance": "dark",
+              "value": "Hardcover-Dark.png"
+            },
+            {
+              "appearance": "tinted",
+              "value": "Hardcover-Mono.png"
+            }
+          ]
+        }
+      ],
+      "specular": false,
+      "shadow": {
+        "kind": "neutral",
+        "opacity": 0
+      },
+      "translucency": {
+        "enabled": false,
+        "value": 0
+      }
+    },
+    {
+      "name": "Paper and ambient shadow",
+      "layers": [
+        {
+          "name": "Reference illumination",
+          "image-name": "Paper light.png",
+          "glass": false,
+          "opacity-specializations": [
+            {
+              "value": 1
+            },
+            {
+              "appearance": "dark",
+              "value": 0
+            },
+            {
+              "appearance": "tinted",
+              "value": 0
+            }
+          ]
+        }
+      ],
+      "specular": false,
+      "shadow": {
+        "kind": "neutral",
+        "opacity": 0
+      },
+      "translucency": {
+        "enabled": false,
+        "value": 0
+      }
+    }
+  ],
+  "supported-platforms": {
+    "squares": "shared"
+  }
+}

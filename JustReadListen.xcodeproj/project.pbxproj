@@ -1,0 +1,967 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		A10000000000000000000011 /* ReaderCore in Frameworks */ = {isa = PBXBuildFile; productRef = A10000000000000000000021 /* ReaderCore */; };
+		A10000000000000000000012 /* Formats in Frameworks */ = {isa = PBXBuildFile; productRef = A10000000000000000000022 /* Formats */; };
+		A10000000000000000000013 /* Library in Frameworks */ = {isa = PBXBuildFile; productRef = A10000000000000000000023 /* Library */; };
+		A10000000000000000000014 /* Voices in Frameworks */ = {isa = PBXBuildFile; productRef = A10000000000000000000024 /* Voices */; };
+		A10000000000000000000015 /* LocalSpeech in Frameworks */ = {isa = PBXBuildFile; platformFilters = (ios, macos, ); productRef = A10000000000000000000025 /* LocalSpeech */; };
+		A10000000000000000000016 /* ReaderLayout in Frameworks */ = {isa = PBXBuildFile; productRef = A10000000000000000000026 /* ReaderLayout */; };
+		A10000000000000000000111 /* JustReadListenWatch.app in Embed Watch Content */ = {isa = PBXBuildFile; fileRef = A10000000000000000000101 /* JustReadListenWatch.app */; platformFilter = ios; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		A10000000000000000000112 /* JustReadListenWidgets.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = A10000000000000000000102 /* JustReadListenWidgets.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		A10000000000000000000113 /* WatchLink in Frameworks */ = {isa = PBXBuildFile; productRef = A10000000000000000000121 /* WatchLink */; };
+		A10000000000000000000114 /* WatchLink in Frameworks */ = {isa = PBXBuildFile; productRef = A10000000000000000000122 /* WatchLink */; };
+		A10000000000000000000115 /* WatchLink in Frameworks */ = {isa = PBXBuildFile; productRef = A10000000000000000000123 /* WatchLink */; };
+		A10000000000000000000116 /* AppIcon.icon in Resources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000103 /* AppIcon.icon */; };
+		A1000000000000000000011A /* Translations in Frameworks */ = {isa = PBXBuildFile; productRef = A1000000000000000000012A /* Translations */; };
+		A1000000000000000000030D /* WatchLink in Frameworks */ = {isa = PBXBuildFile; productRef = A1000000000000000000030C /* WatchLink */; };
+		A1000000000000000000030E /* JustReadListenPhoneWidgets.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = A10000000000000000000301 /* JustReadListenPhoneWidgets.appex */; platformFilter = ios; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		A10000000000000000000141 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = A10000000000000000000052 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = A10000000000000000000151;
+			remoteInfo = JustReadListenWatch;
+		};
+		A10000000000000000000142 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = A10000000000000000000052 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = A10000000000000000000152;
+			remoteInfo = JustReadListenWidgets;
+		};
+		A10000000000000000000310 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = A10000000000000000000052 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = A10000000000000000000305;
+			remoteInfo = JustReadListenPhoneWidgets;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		A10000000000000000000131 /* Embed Watch Content */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "$(CONTENTS_FOLDER_PATH)/Watch";
+			dstSubfolderSpec = 16;
+			files = (
+				A10000000000000000000111 /* JustReadListenWatch.app in Embed Watch Content */,
+			);
+			name = "Embed Watch Content";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A10000000000000000000132 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				A10000000000000000000112 /* JustReadListenWidgets.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A1000000000000000000030F /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				A1000000000000000000030E /* JustReadListenPhoneWidgets.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		A10000000000000000000001 /* JustReadListen.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = JustReadListen.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		A10000000000000000000002 /* Base.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Base.xcconfig; sourceTree = "<group>"; };
+		A10000000000000000000003 /* Local.example.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Local.example.xcconfig; sourceTree = "<group>"; };
+		A10000000000000000000101 /* JustReadListenWatch.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = JustReadListenWatch.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		A10000000000000000000102 /* JustReadListenWidgets.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = JustReadListenWidgets.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		A10000000000000000000103 /* AppIcon.icon */ = {isa = PBXFileReference; lastKnownFileType = folder.iconcomposer.icon; name = AppIcon.icon; path = App/Shared/AppIcon.icon; sourceTree = SOURCE_ROOT; };
+		A10000000000000000000301 /* JustReadListenPhoneWidgets.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = JustReadListenPhoneWidgets.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		A10000000000000000000004 /* App */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = App;
+			sourceTree = "<group>";
+		};
+		A10000000000000000000104 /* App */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = App;
+			sourceTree = "<group>";
+		};
+		A10000000000000000000105 /* Widgets */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Widgets;
+			sourceTree = "<group>";
+		};
+		A10000000000000000000106 /* Shared */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		A10000000000000000000302 /* Extension */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Extension;
+			sourceTree = "<group>";
+		};
+		A10000000000000000000303 /* Shared */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Shared;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		A10000000000000000000031 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A10000000000000000000011 /* ReaderCore in Frameworks */,
+				A10000000000000000000016 /* ReaderLayout in Frameworks */,
+				A10000000000000000000012 /* Formats in Frameworks */,
+				A10000000000000000000013 /* Library in Frameworks */,
+				A10000000000000000000015 /* LocalSpeech in Frameworks */,
+				A10000000000000000000014 /* Voices in Frameworks */,
+				A10000000000000000000113 /* WatchLink in Frameworks */,
+				A1000000000000000000011A /* Translations in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A10000000000000000000161 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A10000000000000000000114 /* WatchLink in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A10000000000000000000162 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A10000000000000000000115 /* WatchLink in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A10000000000000000000307 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A1000000000000000000030D /* WatchLink in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		A10000000000000000000041 = {
+			isa = PBXGroup;
+			children = (
+				A10000000000000000000004 /* App */,
+				A10000000000000000000043 /* Config */,
+				A10000000000000000000107 /* Watch */,
+				A10000000000000000000304 /* PhoneWidgets */,
+				A10000000000000000000042 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		A10000000000000000000042 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				A10000000000000000000001 /* JustReadListen.app */,
+				A10000000000000000000101 /* JustReadListenWatch.app */,
+				A10000000000000000000102 /* JustReadListenWidgets.appex */,
+				A10000000000000000000301 /* JustReadListenPhoneWidgets.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		A10000000000000000000043 /* Config */ = {
+			isa = PBXGroup;
+			children = (
+				A10000000000000000000002 /* Base.xcconfig */,
+				A10000000000000000000003 /* Local.example.xcconfig */,
+			);
+			path = Config;
+			sourceTree = "<group>";
+		};
+		A10000000000000000000107 /* Watch */ = {
+			isa = PBXGroup;
+			children = (
+				A10000000000000000000104 /* App */,
+				A10000000000000000000106 /* Shared */,
+				A10000000000000000000105 /* Widgets */,
+				A10000000000000000000103 /* AppIcon.icon */,
+			);
+			path = Watch;
+			sourceTree = "<group>";
+		};
+		A10000000000000000000304 /* PhoneWidgets */ = {
+			isa = PBXGroup;
+			children = (
+				A10000000000000000000302 /* Extension */,
+				A10000000000000000000303 /* Shared */,
+			);
+			path = PhoneWidgets;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		A10000000000000000000051 /* JustReadListen */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A10000000000000000000072 /* Build configuration list for PBXNativeTarget "JustReadListen" */;
+			buildPhases = (
+				A10000000000000000000032 /* Sources */,
+				A10000000000000000000031 /* Frameworks */,
+				A10000000000000000000033 /* Resources */,
+				A10000000000000000000131 /* Embed Watch Content */,
+				A1000000000000000000030F /* Embed Foundation Extensions */,
+				A10000000000000000000034 /* Name the iCloud folder */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				A10000000000000000000171 /* PBXTargetDependency */,
+				A10000000000000000000311 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				A10000000000000000000004 /* App */,
+				A10000000000000000000303 /* Shared */,
+			);
+			name = JustReadListen;
+			packageProductDependencies = (
+				A10000000000000000000021 /* ReaderCore */,
+				A10000000000000000000026 /* ReaderLayout */,
+				A10000000000000000000022 /* Formats */,
+				A10000000000000000000023 /* Library */,
+				A10000000000000000000025 /* LocalSpeech */,
+				A10000000000000000000024 /* Voices */,
+				A10000000000000000000121 /* WatchLink */,
+				A1000000000000000000012A /* Translations */,
+			);
+			productName = JustReadListen;
+			productReference = A10000000000000000000001 /* JustReadListen.app */;
+			productType = "com.apple.product-type.application";
+		};
+		A10000000000000000000151 /* JustReadListenWatch */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A10000000000000000000193 /* Build configuration list for PBXNativeTarget "JustReadListenWatch" */;
+			buildPhases = (
+				A10000000000000000000181 /* Sources */,
+				A10000000000000000000161 /* Frameworks */,
+				A10000000000000000000183 /* Resources */,
+				A10000000000000000000132 /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				A10000000000000000000172 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				A10000000000000000000104 /* App */,
+				A10000000000000000000106 /* Shared */,
+			);
+			name = JustReadListenWatch;
+			packageProductDependencies = (
+				A10000000000000000000122 /* WatchLink */,
+			);
+			productName = JustReadListenWatch;
+			productReference = A10000000000000000000101 /* JustReadListenWatch.app */;
+			productType = "com.apple.product-type.application";
+		};
+		A10000000000000000000152 /* JustReadListenWidgets */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A10000000000000000000194 /* Build configuration list for PBXNativeTarget "JustReadListenWidgets" */;
+			buildPhases = (
+				A10000000000000000000182 /* Sources */,
+				A10000000000000000000162 /* Frameworks */,
+				A10000000000000000000184 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				A10000000000000000000105 /* Widgets */,
+				A10000000000000000000106 /* Shared */,
+			);
+			name = JustReadListenWidgets;
+			packageProductDependencies = (
+				A10000000000000000000123 /* WatchLink */,
+			);
+			productName = JustReadListenWidgets;
+			productReference = A10000000000000000000102 /* JustReadListenWidgets.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		A10000000000000000000305 /* JustReadListenPhoneWidgets */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A10000000000000000000309 /* Build configuration list for PBXNativeTarget "JustReadListenPhoneWidgets" */;
+			buildPhases = (
+				A10000000000000000000306 /* Sources */,
+				A10000000000000000000307 /* Frameworks */,
+				A10000000000000000000308 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				A10000000000000000000302 /* Extension */,
+				A10000000000000000000303 /* Shared */,
+			);
+			name = JustReadListenPhoneWidgets;
+			packageProductDependencies = (
+				A1000000000000000000030C /* WatchLink */,
+			);
+			productName = JustReadListenPhoneWidgets;
+			productReference = A10000000000000000000301 /* JustReadListenPhoneWidgets.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		A10000000000000000000052 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2700;
+				LastUpgradeCheck = 2700;
+				TargetAttributes = {
+				};
+			};
+			buildConfigurationList = A10000000000000000000071 /* Build configuration list for PBXProject "JustReadListen" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+				ar,
+				ca,
+				cs,
+				da,
+				de,
+				el,
+				es,
+				"es-419",
+				fi,
+				fr,
+				he,
+				hi,
+				hr,
+				hu,
+				id,
+				it,
+				ja,
+				ko,
+				ms,
+				nb,
+				nl,
+				pl,
+				"pt-BR",
+				"pt-PT",
+				ro,
+				sk,
+				sl,
+				sv,
+				th,
+				tr,
+				uk,
+				vi,
+				"zh-Hans",
+				"zh-Hant",
+			);
+			mainGroup = A10000000000000000000041;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				A10000000000000000000081 /* XCLocalSwiftPackageReference "Packages/ReaderCore" */,
+				A10000000000000000000082 /* XCLocalSwiftPackageReference "Packages/Formats" */,
+				A10000000000000000000083 /* XCLocalSwiftPackageReference "Packages/Library" */,
+				A10000000000000000000085 /* XCLocalSwiftPackageReference "Packages/LocalSpeech" */,
+				A10000000000000000000084 /* XCLocalSwiftPackageReference "Packages/Voices" */,
+				A10000000000000000000086 /* XCLocalSwiftPackageReference "Packages/WatchLink" */,
+				A1000000000000000000008A /* XCLocalSwiftPackageReference "Packages/Translations" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = A10000000000000000000042 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				A10000000000000000000051 /* JustReadListen */,
+				A10000000000000000000151 /* JustReadListenWatch */,
+				A10000000000000000000152 /* JustReadListenWidgets */,
+				A10000000000000000000305 /* JustReadListenPhoneWidgets */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		A10000000000000000000033 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A10000000000000000000183 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A10000000000000000000116 /* AppIcon.icon in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A10000000000000000000184 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A10000000000000000000308 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		A10000000000000000000034 /* Name the iCloud folder */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"$(TARGET_BUILD_DIR)/$(INFOPLIST_PATH)",
+			);
+			name = "Name the iCloud folder";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/icloud-folder.stamp",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "# The library's iCloud container shows in iCloud Drive as \"Just Read\". Its key holds the bundle identifier,\n# which Info.plist keys cannot take from a build setting, so it is written into the built Info.plist here.\nplist=\"$TARGET_BUILD_DIR/$INFOPLIST_PATH\"\ncase \"$PLATFORM_NAME\" in\n    macosx) touch \"$DERIVED_FILE_DIR/icloud-folder.stamp\"; exit 0 ;;\n    # Apple TV has no iCloud Drive and no documents container: no folder to name, and none left from before.\n    appletvos|appletvsimulator)\n        /usr/libexec/PlistBuddy -c \"Delete :NSUbiquitousContainers\" \"$plist\" 2>/dev/null || true\n        touch \"$DERIVED_FILE_DIR/icloud-folder.stamp\"; exit 0 ;;\nesac\nkey=\"NSUbiquitousContainers:iCloud.$PRODUCT_BUNDLE_IDENTIFIER\"\n/usr/libexec/PlistBuddy -c \"Delete :NSUbiquitousContainers\" \"$plist\" 2>/dev/null || true\n/usr/libexec/PlistBuddy -c \"Add :NSUbiquitousContainers dict\" -c \"Add :$key dict\" -c \"Add :$key:NSUbiquitousContainerIsDocumentScopePublic bool true\" -c \"Add :$key:NSUbiquitousContainerName string Just Read\" -c \"Add :$key:NSUbiquitousContainerSupportedFolderLevels string Any\" \"$plist\"\ntouch \"$DERIVED_FILE_DIR/icloud-folder.stamp\"\n";
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		A10000000000000000000032 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A10000000000000000000181 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A10000000000000000000182 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A10000000000000000000306 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		A10000000000000000000171 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			platformFilter = ios;
+			target = A10000000000000000000151 /* JustReadListenWatch */;
+			targetProxy = A10000000000000000000141 /* PBXContainerItemProxy */;
+		};
+		A10000000000000000000172 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = A10000000000000000000152 /* JustReadListenWidgets */;
+			targetProxy = A10000000000000000000142 /* PBXContainerItemProxy */;
+		};
+		A10000000000000000000311 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			platformFilter = ios;
+			target = A10000000000000000000305 /* JustReadListenPhoneWidgets */;
+			targetProxy = A10000000000000000000310 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		A10000000000000000000061 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = A10000000000000000000002 /* Base.xcconfig */;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				MACOSX_DEPLOYMENT_TARGET = 26.0;
+				ONLY_ACTIVE_ARCH = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				TVOS_DEPLOYMENT_TARGET = 26.0;
+				XROS_DEPLOYMENT_TARGET = 26.0;
+			};
+			name = Debug;
+		};
+		A10000000000000000000062 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = A10000000000000000000002 /* Base.xcconfig */;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				MACOSX_DEPLOYMENT_TARGET = 26.0;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				TVOS_DEPLOYMENT_TARGET = 26.0;
+				VALIDATE_PRODUCT = YES;
+				XROS_DEPLOYMENT_TARGET = 26.0;
+			};
+			name = Release;
+		};
+		A10000000000000000000063 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				"CODE_SIGN_ENTITLEMENTS[sdk=appletvos*]" = "Config/JustReadListen-tvOS.entitlements";
+				"CODE_SIGN_ENTITLEMENTS[sdk=appletvsimulator*]" = "Config/JustReadListen-tvOS.entitlements";
+				"CODE_SIGN_ENTITLEMENTS[sdk=iphoneos*]" = "Config/JustReadListen-iOS.entitlements";
+				"CODE_SIGN_ENTITLEMENTS[sdk=iphonesimulator*]" = "Config/JustReadListen-iOS.entitlements";
+				"CODE_SIGN_ENTITLEMENTS[sdk=macosx*]" = "$(MAC_ENTITLEMENTS)";
+				"CODE_SIGN_ENTITLEMENTS[sdk=xros*]" = "Config/JustReadListen-iOS.entitlements";
+				"CODE_SIGN_ENTITLEMENTS[sdk=xrsimulator*]" = "Config/JustReadListen-iOS.entitlements";
+				"CODE_SIGN_IDENTITY[sdk=macosx*]" = "$(MAC_SIGN_IDENTITY)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_OUTGOING_NETWORK_CONNECTIONS = YES;
+				ENABLE_PREVIEWS = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				ENABLE_USER_SELECTED_FILES = readwrite;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Config/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Just Read";
+				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.books";
+				INFOPLIST_KEY_NSFaceIDUsageDescription = "Unlock Just Read & Listen with Face ID.";
+				"INFOPLIST_KEY_NSSupportsLiveActivities[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_NSSupportsLiveActivities[sdk=iphonesimulator*]" = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "$(APP_BUNDLE_ID)";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx xros xrsimulator appletvos appletvsimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2,3,7";
+			};
+			name = Debug;
+		};
+		A10000000000000000000064 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				"CODE_SIGN_ENTITLEMENTS[sdk=appletvos*]" = "Config/JustReadListen-tvOS.entitlements";
+				"CODE_SIGN_ENTITLEMENTS[sdk=appletvsimulator*]" = "Config/JustReadListen-tvOS.entitlements";
+				"CODE_SIGN_ENTITLEMENTS[sdk=iphoneos*]" = "Config/JustReadListen-iOS.entitlements";
+				"CODE_SIGN_ENTITLEMENTS[sdk=iphonesimulator*]" = "Config/JustReadListen-iOS.entitlements";
+				"CODE_SIGN_ENTITLEMENTS[sdk=macosx*]" = "$(MAC_ENTITLEMENTS)";
+				"CODE_SIGN_ENTITLEMENTS[sdk=xros*]" = "Config/JustReadListen-iOS.entitlements";
+				"CODE_SIGN_ENTITLEMENTS[sdk=xrsimulator*]" = "Config/JustReadListen-iOS.entitlements";
+				"CODE_SIGN_IDENTITY[sdk=macosx*]" = "$(MAC_SIGN_IDENTITY)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_OUTGOING_NETWORK_CONNECTIONS = YES;
+				ENABLE_PREVIEWS = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				ENABLE_USER_SELECTED_FILES = readwrite;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Config/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Just Read";
+				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.books";
+				INFOPLIST_KEY_NSFaceIDUsageDescription = "Unlock Just Read & Listen with Face ID.";
+				"INFOPLIST_KEY_NSSupportsLiveActivities[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_NSSupportsLiveActivities[sdk=iphonesimulator*]" = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "$(APP_BUNDLE_ID)";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx xros xrsimulator appletvos appletvsimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2,3,7";
+			};
+			name = Release;
+		};
+		A10000000000000000000195 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = "Config/JustReadListen-Watch.entitlements";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Just Read";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				INFOPLIST_KEY_WKCompanionAppBundleIdentifier = "$(APP_BUNDLE_ID)";
+				INFOPLIST_KEY_WKRunsIndependentlyOfCompanionApp = NO;
+				INFOPLIST_KEY_WKSupportsLiveActivityLaunchAttributeTypes = ListeningActivityAttributes;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "$(APP_BUNDLE_ID).watchkitapp";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				SUPPORTED_PLATFORMS = "watchos watchsimulator";
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				WATCHOS_DEPLOYMENT_TARGET = 26.0;
+			};
+			name = Debug;
+		};
+		A10000000000000000000196 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = "Config/JustReadListen-Watch.entitlements";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Just Read";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				INFOPLIST_KEY_WKCompanionAppBundleIdentifier = "$(APP_BUNDLE_ID)";
+				INFOPLIST_KEY_WKRunsIndependentlyOfCompanionApp = NO;
+				INFOPLIST_KEY_WKSupportsLiveActivityLaunchAttributeTypes = ListeningActivityAttributes;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "$(APP_BUNDLE_ID).watchkitapp";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				SUPPORTED_PLATFORMS = "watchos watchsimulator";
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				WATCHOS_DEPLOYMENT_TARGET = 26.0;
+			};
+			name = Release;
+		};
+		A10000000000000000000197 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_ENTITLEMENTS = "Config/JustReadListen-WatchWidgets.entitlements";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Config/WatchWidgets-Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "Just Read";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "$(APP_BUNDLE_ID).watchkitapp.widgets";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				SUPPORTED_PLATFORMS = "watchos watchsimulator";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) WIDGET_EXTENSION";
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				WATCHOS_DEPLOYMENT_TARGET = 26.0;
+			};
+			name = Debug;
+		};
+		A10000000000000000000198 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_ENTITLEMENTS = "Config/JustReadListen-WatchWidgets.entitlements";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Config/WatchWidgets-Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "Just Read";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "$(APP_BUNDLE_ID).watchkitapp.widgets";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				SUPPORTED_PLATFORMS = "watchos watchsimulator";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) WIDGET_EXTENSION";
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				WATCHOS_DEPLOYMENT_TARGET = 26.0;
+			};
+			name = Release;
+		};
+		A1000000000000000000030A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_ENTITLEMENTS = "Config/JustReadListen-PhoneWidgets.entitlements";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Config/PhoneWidgets-Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "Just Read";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "$(APP_BUNDLE_ID).widgets";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) WIDGET_EXTENSION";
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		A1000000000000000000030B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_ENTITLEMENTS = "Config/JustReadListen-PhoneWidgets.entitlements";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Config/PhoneWidgets-Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "Just Read";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "$(APP_BUNDLE_ID).widgets";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) WIDGET_EXTENSION";
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		A10000000000000000000071 /* Build configuration list for PBXProject "JustReadListen" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A10000000000000000000061 /* Debug */,
+				A10000000000000000000062 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A10000000000000000000072 /* Build configuration list for PBXNativeTarget "JustReadListen" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A10000000000000000000063 /* Debug */,
+				A10000000000000000000064 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A10000000000000000000193 /* Build configuration list for PBXNativeTarget "JustReadListenWatch" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A10000000000000000000195 /* Debug */,
+				A10000000000000000000196 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A10000000000000000000194 /* Build configuration list for PBXNativeTarget "JustReadListenWidgets" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A10000000000000000000197 /* Debug */,
+				A10000000000000000000198 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A10000000000000000000309 /* Build configuration list for PBXNativeTarget "JustReadListenPhoneWidgets" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A1000000000000000000030A /* Debug */,
+				A1000000000000000000030B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		A10000000000000000000081 /* XCLocalSwiftPackageReference "Packages/ReaderCore" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = Packages/ReaderCore;
+		};
+		A10000000000000000000082 /* XCLocalSwiftPackageReference "Packages/Formats" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = Packages/Formats;
+		};
+		A10000000000000000000083 /* XCLocalSwiftPackageReference "Packages/Library" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = Packages/Library;
+		};
+		A10000000000000000000084 /* XCLocalSwiftPackageReference "Packages/Voices" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = Packages/Voices;
+		};
+		A10000000000000000000085 /* XCLocalSwiftPackageReference "Packages/LocalSpeech" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = Packages/LocalSpeech;
+		};
+		A10000000000000000000086 /* XCLocalSwiftPackageReference "Packages/WatchLink" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = Packages/WatchLink;
+		};
+		A1000000000000000000008A /* XCLocalSwiftPackageReference "Packages/Translations" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = Packages/Translations;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		A10000000000000000000021 /* ReaderCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = ReaderCore;
+		};
+		A10000000000000000000022 /* Formats */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = Formats;
+		};
+		A10000000000000000000023 /* Library */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = Library;
+		};
+		A10000000000000000000024 /* Voices */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = Voices;
+		};
+		A10000000000000000000025 /* LocalSpeech */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = LocalSpeech;
+		};
+		A10000000000000000000026 /* ReaderLayout */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = ReaderLayout;
+		};
+		A10000000000000000000121 /* WatchLink */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = WatchLink;
+		};
+		A10000000000000000000122 /* WatchLink */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = WatchLink;
+		};
+		A10000000000000000000123 /* WatchLink */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = WatchLink;
+		};
+		A1000000000000000000012A /* Translations */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = Translations;
+		};
+		A1000000000000000000030C /* WatchLink */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = WatchLink;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = A10000000000000000000052 /* Project object */;
+}

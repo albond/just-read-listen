@@ -1,0 +1,9 @@
+// Copy to Local.xcconfig and fill in to sign builds for a device or the App Store.
+// Debug builds for the Mac never sync, so a development Mac signed in to a personal iCloud cannot touch that
+// library. Release builds (TestFlight, the App Store) are not affected. Remove the line to sync a Mac debug build.
+SWIFT_ACTIVE_COMPILATION_CONDITIONS[config=Debug][sdk=macosx*] = $(inherited) SYNC_DISABLED_LOCALLY
+// DEVELOPMENT_TEAM = ABCDE12345
+// BUNDLE_ID_PREFIX = com.yourname
+// The Mac app with iCloud, for sync and TestFlight; it needs the team above:
+// MAC_SIGN_IDENTITY = Apple Development
+// MAC_ENTITLEMENTS = Config/JustReadListen-macOS-iCloud.entitlements

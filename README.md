@@ -13,11 +13,12 @@
     </picture>
   </a>
 </p>
-<p align="center">Free. No ads. No account. No tracking.</p>
+<p align="center">Free. No ads. No account. No tracking. Open source.</p>
 
 <p align="center">
   <a href="#license-and-authorship"><img src="https://img.shields.io/badge/License-GPL--3.0-blue?style=flat-square" alt="License: GPL-3.0"></a>
   <a href="#download"><img src="https://img.shields.io/badge/iOS%20%C2%B7%20iPadOS%20%C2%B7%20macOS%20%C2%B7%20visionOS%20%C2%B7%20tvOS%20%C2%B7%20watchOS-26%2B-1F1D4D?logo=apple&amp;logoColor=white&amp;style=flat-square" alt="iOS, iPadOS, macOS, visionOS, tvOS and watchOS 26 or later"></a>
+  <a href="#build-it-yourself"><img src="https://img.shields.io/badge/Swift-SwiftUI-F05138?logo=swift&amp;logoColor=white&amp;style=flat-square" alt="Written in Swift with SwiftUI"></a>
 </p>
 
 <p align="center">
@@ -29,10 +30,10 @@
 </p>
 
 <p align="center">
-  <a href="#almost-any-format">Features</a> · <a href="#in-your-language">35 languages</a> · <a href="#private-by-design">Privacy</a> · <a href="#download">Download</a>  · <a href="#open-tts-contract">Open TTS Contract</a> · <a href="#support-the-project">Tip jar</a>
+  <a href="#almost-any-format">Features</a> · <a href="#in-your-language">35 languages</a> · <a href="#private-by-design">Privacy</a> · <a href="#download">Download</a> · <a href="#build-it-yourself">Build it yourself</a>  · <a href="#open-tts-contract">Open TTS Contract</a> · <a href="#support-the-project">Tip jar</a>
 </p>
 
-I love books and read several every week: on my phone on the way, on my iPad at home, and by ear when my eyes get tired. So I made the reader I wanted, and I use it every day. Now it is yours too, for free.
+I love books and read several every week: on my phone on the way, on my iPad at home, and by ear when my eyes get tired. So I made the reader I wanted, and I use it every day. Now it is yours too, for free, with its source code right here.
 
 <p align="center">
   <picture><source media="(prefers-color-scheme: dark)" srcset="Resources/Screenshots/night/hero.jpg"><img src="Resources/Screenshots/hero.jpg" alt="Two iPhones and an iPad in a pale studio with glass books: the library, a page of Pride and Prejudice and a comic."></picture>
@@ -103,20 +104,20 @@ iPhone, iPad, Mac, Apple Vision Pro and Apple TV, each with an app made for it: 
 
 The interface speaks 35 languages: English, Arabic (العربية), Catalan (Català), Chinese Simplified (简体中文), Chinese Traditional (繁體中文), Croatian (Hrvatski), Czech (Čeština), Danish (Dansk), Dutch (Nederlands), Finnish (Suomi), French (Français), German (Deutsch), Greek (Ελληνικά), Hebrew (עברית), Hindi (हिन्दी), Hungarian (Magyar), Indonesian (Bahasa Indonesia), Italian (Italiano), Japanese (日本語), Korean (한국어), Malay (Bahasa Melayu), Norwegian Bokmål (Norsk bokmål), Polish (Polski), Portuguese (Brazil) (Português (Brasil)), Portuguese (Portugal) (Português (Portugal)), Romanian (Română), Slovak (Slovenčina), Slovenian (Slovenščina), Spanish (Spain) (Español (España)), Spanish (Latin America) (Español (Latinoamérica)), Swedish (Svenska), Thai (ไทย), Turkish (Türkçe), Ukrainian (Українська), Vietnamese (Tiếng Việt).
 
-Missing yours, or want a better word somewhere? A language pack, one JSON file of the app's strings and their translations, adds a language or corrects one in the app.
+Missing yours, or want a better word somewhere? A language pack, one JSON file of the app's strings and their translations, adds a language or corrects one in the app; see [`Packages/Translations`](Packages/Translations).
 
 ## Private by design
 
 No account, no ads, no analytics, no tracking, and no server of mine between you and your books. See the [privacy policy](PRIVACY.md).
 
-It reaches the network only for these, and only when you use them:
+You do not have to take my word for it: the whole app is in this repository. It reaches the network only for these, and only when you use them:
 
-| What | When |
-| --- | --- |
-| Your iCloud | You sync through iCloud |
-| Your SMB share or WebDAV server | You add one in Settings › Sync |
-| Hugging Face | You download a natural voice |
-| A cloud voice service or your own speech server | You add its key or address |
+| What | When | Where in the code |
+| --- | --- | --- |
+| Your iCloud | You sync through iCloud | [`App/Shared/Sync`](App/Shared/Sync) |
+| Your SMB share or WebDAV server | You add one in Settings › Sync | [`Packages/Library/Sources/Library/Sync`](Packages/Library/Sources/Library/Sync), [`App/Shared/Sync`](App/Shared/Sync) |
+| Hugging Face | You download a natural voice | [`App/Shared/Speech`](App/Shared/Speech), [`Packages/Voices`](Packages/Voices) |
+| A cloud voice service or your own speech server | You add its key or address | [`Packages/Voices`](Packages/Voices) |
 
 There are no analytics, advertising or crash-reporting libraries. The only third-party code is [sherpa-onnx](https://github.com/k2-fsa/sherpa-onnx) with ONNX Runtime, which runs the natural voices on your device; see [third-party notices](docs/third-party-notices.md).
 
@@ -138,6 +139,41 @@ Just Read & Listen is available **free on the App Store** for iPhone, iPad, Mac,
 </p>
 
 Requires **iOS, iPadOS, macOS, visionOS, tvOS or watchOS 26 or later**.
+
+## Build it yourself
+
+Prefer not to use the App Store, or want to check what you run? Build the app from this source.
+
+1. Install **Xcode 27** with the platforms you want (iOS, macOS, tvOS, visionOS, watchOS 26 or later).
+2. Clone the repository and open the project:
+
+   ```sh
+   git clone https://github.com/albond/just-read-listen.git
+   cd just-read-listen
+   open JustReadListen.xcodeproj
+   ```
+
+3. Pick the **JustReadListen** scheme and a simulator or **My Mac**, then press **Run**. Xcode fetches the one package dependency itself. No developer account is needed for a simulator or for a Mac build that runs on your own Mac.
+4. To run it on your iPhone, iPad, Apple TV or Vision Pro, or to sync through iCloud, sign it with your own team: copy `Config/Local.example.xcconfig` to `Config/Local.xcconfig` and fill in your team and bundle identifier prefix. The iCloud record types are in `Config/CloudKit/schema.ckdb`.
+
+<details>
+<summary><strong>What is where</strong></summary>
+
+| Folder | What it holds |
+| --- | --- |
+| [`App`](App) | The app for iPhone, iPad, Mac, Apple Vision Pro and Apple TV |
+| [`Watch`](Watch) | The Apple Watch remote and its complications |
+| [`PhoneWidgets`](PhoneWidgets) | Home Screen widgets and the Live Activity |
+| [`Packages/Formats`](Packages/Formats) | The book, document and comic decoders |
+| [`Packages/ReaderCore`](Packages/ReaderCore) | The book model, text layout, hyphenation and chapters |
+| [`Packages/Library`](Packages/Library) | The library, its storage and sync |
+| [`Packages/Voices`](Packages/Voices) | Reading aloud: speech engines and the Open TTS client |
+| [`Packages/LocalSpeech`](Packages/LocalSpeech) | Natural voices on the device |
+| [`Packages/Translations`](Packages/Translations) | Interface languages and language packs |
+| [`Packages/WatchLink`](Packages/WatchLink) | The link between the phone and the watch |
+| [`Config`](Config) | Build settings, entitlements and the iCloud schema |
+
+</details>
 
 ## Feedback
 
@@ -184,6 +220,6 @@ The app's design, ideas and principles are mine as well: how it reads, lays out,
 
 ## Project information
 
-This repository holds the app's documentation and its policies; the source code follows. Third-party components keep their own licenses; see [third-party notices](docs/third-party-notices.md).
+This repository holds the source code of the app, its documentation and its policies. Third-party components keep their own licenses; see [third-party notices](docs/third-party-notices.md).
 
 [Privacy policy](PRIVACY.md) · [Support](SUPPORT.md) · [Security](SECURITY.md) · [Open TTS Contract](docs/open-tts-contract.md) · [Issues](https://github.com/albond/just-read-listen/issues)
