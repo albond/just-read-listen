@@ -6,7 +6,7 @@
 <p align="center"><strong>From one book lover to every reader.</strong><br>Read with your eyes, keep going by ear, pick up on any device.</p>
 
 <p align="center">
-  <a href="https://apps.apple.com/app/id6840176449">
+  <a href="https://apps.apple.com/app/just-read-listen/id6840176449">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="https://toolbox.marketingtools.apple.com/api/badges/download-on-the-app-store/white/en-us?size=250x83">
       <img src="https://toolbox.marketingtools.apple.com/api/badges/download-on-the-app-store/black/en-us?size=250x83" alt="Download on the App Store" height="50">
@@ -130,7 +130,7 @@ An open HTTP contract for anyone who wants to plug their own speech engine into 
 Just Read & Listen is available **free on the App Store** for iPhone, iPad, Mac, Apple Vision Pro, Apple TV and Apple Watch, with the interface in [35 languages](#in-your-language).
 
 <p>
-  <a href="https://apps.apple.com/app/id6840176449">
+  <a href="https://apps.apple.com/app/just-read-listen/id6840176449">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="https://toolbox.marketingtools.apple.com/api/badges/download-on-the-app-store/white/en-us?size=250x83">
       <img src="https://toolbox.marketingtools.apple.com/api/badges/download-on-the-app-store/black/en-us?size=250x83" alt="Download on the App Store" height="44">

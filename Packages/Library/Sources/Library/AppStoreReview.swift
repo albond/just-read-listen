@@ -4,7 +4,7 @@ import Foundation
 /// The app never asks for a review by itself: no system prompt, no reminders.
 public enum AppStoreReview {
     /// The Info.plist key that holds the app's App Store id (the digits of `apps.apple.com/app/id<ID>`).
-    /// It is empty until the app is listed; while it is, the item is hidden.
+    /// While it is empty, the item is hidden.
     public static let infoKey = "AppStoreID"
 
     /// The kind of link: the Mac App Store app, or the App Store on iPhone and iPad.

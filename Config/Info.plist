@@ -3,7 +3,7 @@
 <plist version="1.0">
 <dict>
 	<key>AppStoreID</key>
-	<string></string>
+	<string>6840176449</string>
 	<key>BGTaskSchedulerPermittedIdentifiers</key>
 	<array>
 		<string>$(PRODUCT_BUNDLE_IDENTIFIER).sync</string>
